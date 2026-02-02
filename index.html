@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Valentine</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<audio id="noSound" preload="auto" src="https://assets.mixkit.co/sfx/preview/mixkit-ios-notification-267.mp3"></audio>
+<audio id="yesSound" preload="auto" src="https://assets.mixkit.co/sfx/preview/mixkit-arcade-retro-winning-2068.mp3"></audio>
+
+<div class="toast-container" id="toastContainer"></div>
+
+<div class="container">
+  <div class="card">
+    <div class="icon">🐻</div>
+    <h1 id="mainText">Will you be my Valentine?</h1>
+
+    <div class="buttons" id="buttons">
+      <button class="yes-btn" id="yesBtn">Yes 💖</button>
+      <button class="no-btn" id="noBtn">No 😏</button>
+    </div>
+
+    <div class="celebration hidden" id="celebration"></div>
+  </div>
+</div>
+
+<div id="confetti"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
